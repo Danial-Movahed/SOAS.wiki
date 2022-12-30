@@ -1,5 +1,9 @@
 HoNic engine is a house scoring system. This works by having a coefficient value for any given characteristic.
 
+The formula is like this:
+
+`nice = loc*room*parking*store*floor/(price/meter)*((year/5)+1)`
+
 You can see the usage in [MyHouse.py](https://github.com/Danial-Movahed/SOAS/blob/NewGeneration/Gui/MyHouses.py#L23)
 
 For houses set for sale, the calculation is very straight forward.
